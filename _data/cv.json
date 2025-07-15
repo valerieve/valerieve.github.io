@@ -8,7 +8,7 @@
     "location": {
       "address": "",
       "postalCode": "",
-      "city": "Earth",
+      "city": "Houston",
       "countryCode": "US",
       "region": ""
     },
@@ -33,35 +33,17 @@
   "work": [],
   "education": [
     {
-      "institution": "GitHub University",
-      "area": "Ph.D in Version Control Theory",
+      "institution": "Texas A&M University",
+      "area": "B.S. in Statistics",
       "studyType": "",
       "startDate": "",
-      "endDate": "2018",
-      "gpa": null,
-      "courses": []
-    },
-    {
-      "institution": "GitHub University",
-      "area": "M.S. in Jekyll",
-      "studyType": "",
-      "startDate": "",
-      "endDate": "2014",
-      "gpa": null,
-      "courses": []
-    },
-    {
-      "institution": "GitHub University",
-      "area": "B.S. in GitHub",
-      "studyType": "",
-      "startDate": "",
-      "endDate": "2012",
+      "endDate": "",
       "gpa": null,
       "courses": []
     }
   ],
   "skills": [],
-  "languages": [],
+  "languages": "English, Mandarin Chinese",
   "interests": [],
   "references": [],
   "publications": [
